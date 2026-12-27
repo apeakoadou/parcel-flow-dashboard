@@ -1,0 +1,14 @@
+# Generated data (recreate with src/generate_parcel_data.py)
+synthetic_parcel_data/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS / Power BI temp files
+.DS_Store
+*.pbi*.tmp
+.pbi/
